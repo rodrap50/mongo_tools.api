@@ -1,0 +1,16 @@
+services:
+  mongodb.tools:
+    image: mongodb.tools
+    build:
+      context: .
+      dockerfile: MongoDB.Tools/Dockerfile
+
+  mongotools:
+     image: mongotools
+     build:
+       context: .
+       dockerfile: MongoTools/Dockerfile
+     ports:
+       - "5000:8080"
+       - "5001:8081"
+
